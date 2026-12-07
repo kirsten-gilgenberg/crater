@@ -4,6 +4,7 @@ namespace Crater\Http\Controllers\V1\Admin\Expense;
 
 use Crater\Http\Controllers\Controller;
 use Crater\Models\Expense;
+use Silber\Bouncer\BouncerFacade;
 
 class ShowReceiptController extends Controller
 {
@@ -15,6 +16,8 @@ class ShowReceiptController extends Controller
      */
     public function __invoke(Expense $expense)
     {
+        BouncerFacade::scope()->to($expense->company_id);
+
         $this->authorize('view', $expense);
 
         if ($expense) {
