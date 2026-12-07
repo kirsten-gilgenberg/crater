@@ -284,7 +284,7 @@ class EnvironmentManager
             case 'smtp':
 
                 $oldMailData =
-                    'MAIL_DRIVER='.config('mail.driver')."\n".
+                    'MAIL_DRIVER='.config('mail.default')."\n".
                     'MAIL_HOST='.config('mail.host')."\n".
                     'MAIL_PORT='.config('mail.port')."\n".
                     'MAIL_USERNAME='.config('mail.username')."\n".
@@ -306,7 +306,7 @@ class EnvironmentManager
 
             case 'mailgun':
                 $oldMailData =
-                    'MAIL_DRIVER='.config('mail.driver')."\n".
+                    'MAIL_DRIVER='.config('mail.default')."\n".
                     'MAIL_HOST='.config('mail.host')."\n".
                     'MAIL_PORT='.config('mail.port')."\n".
                     'MAIL_USERNAME='.config('mail.username')."\n".
@@ -340,7 +340,7 @@ class EnvironmentManager
 
             case 'ses':
                 $oldMailData =
-                    'MAIL_DRIVER='.config('mail.driver')."\n".
+                    'MAIL_DRIVER='.config('mail.default')."\n".
                     'MAIL_HOST='.config('mail.host')."\n".
                     'MAIL_PORT='.config('mail.port')."\n".
                     'MAIL_USERNAME='.config('mail.username')."\n".
@@ -372,7 +372,7 @@ class EnvironmentManager
 
             case 'mail':
                 $oldMailData =
-                    'MAIL_DRIVER='.config('mail.driver')."\n".
+                    'MAIL_DRIVER='.config('mail.default')."\n".
                     'MAIL_HOST='.config('mail.host')."\n".
                     'MAIL_PORT='.config('mail.port')."\n".
                     'MAIL_USERNAME='.config('mail.username')."\n".
@@ -394,7 +394,7 @@ class EnvironmentManager
 
             case 'sendmail':
                 $oldMailData =
-                    'MAIL_DRIVER='.config('mail.driver')."\n".
+                    'MAIL_DRIVER='.config('mail.default')."\n".
                     'MAIL_HOST='.config('mail.host')."\n".
                     'MAIL_PORT='.config('mail.port')."\n".
                     'MAIL_USERNAME='.config('mail.username')."\n".

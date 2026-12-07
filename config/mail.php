@@ -30,7 +30,7 @@ return [
         'smtp' => [
             'transport' => 'smtp',
             'host' => env('MAIL_HOST', 'smtp.mailgun.org'),
-            'port' => env('MAIL_PORT', 587),
+            'port' => env('MAIL_PORT') ?: 587,
             'encryption' => env('MAIL_ENCRYPTION', 'tls'),
             'username' => env('MAIL_USERNAME'),
             'password' => env('MAIL_PASSWORD'),
@@ -74,12 +74,12 @@ return [
     |--------------------------------------------------------------------------
     |
     | Not read by Laravel 9. Kept because the mail settings screen and
-    | EnvironmentManager still read config('mail.driver'), config('mail.host')
-    | and so on to show and rewrite the current values.
+    | EnvironmentManager still read config('mail.host'), config('mail.port')
+    | and so on to show and rewrite the current values. Do not add a
+    | "driver" key here: when it is set, Laravel ignores "mailers" above and
+    | falls back to this legacy layout.
     |
     */
-
-    'driver' => env('MAIL_MAILER', env('MAIL_DRIVER', 'smtp')),
 
     /*
     |--------------------------------------------------------------------------
