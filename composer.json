@@ -100,7 +100,27 @@
         "PKSA-nbbk-znnv-3y2b": "No fix on Laravel 9.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
         "PKSA-273f-gxck-7gpy": "No fix on Laravel 9.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
         "PKSA-w7xr-vk7n-rstm": "No fix on Laravel 9.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
-        "PKSA-zwc5-qtrz-zm1n": "No fix on Laravel 9.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250."
+        "PKSA-zwc5-qtrz-zm1n": "No fix on Laravel 9.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
+        "PKSA-7567-ypy7-f3yn": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-sgm8-1xcp-bj7c": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-sr9t-nhyt-2gqs": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-16fm-tg19-kz9f": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-7fhc-d1t3-wccc": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-nrwf-drgv-dtyn": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-6gnv-zb3x-x4nv": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-zqv1-wb2k-m778": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-c3qv-pyjx-rn63": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-4zx3-v5y3-4kd2": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-3x2y-3rbt-8qtd": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-4wqj-2k6d-zyg3": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-xggw-63vc-6cjz": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-gzfy-jkc7-87gz": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-2jm5-zg8t-gmsk": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-zz6c-99qn-3hnd": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-qvhs-ry2j-51w5": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-ckqv-7yzv-gvdp": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-ttj4-387d-f4dg": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250.",
+        "PKSA-z7tc-rpn4-1cc2": "No fix on Laravel 9.x (fixed only in Laravel 12.x and later); needs a Laravel upgrade follow-up of BAH-5250."
       }
     }
   },
