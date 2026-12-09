@@ -24,7 +24,14 @@ class AddGeneratedConversionsToMediaTable extends Migration
             $table->json('generated_conversions')->nullable();
         });
 
-        DB::table('media')->whereNull('generated_conversions')->update(['generated_conversions' => '[]']);
+        // Backfill in id-ranged batches so large media tables are not locked by a single UPDATE.
+        DB::table('media')
+            ->whereNull('generated_conversions')
+            ->chunkById(1000, function ($rows) {
+                DB::table('media')
+                    ->whereIn('id', $rows->pluck('id'))
+                    ->update(['generated_conversions' => '[]']);
+            });
     }
 
     /**
