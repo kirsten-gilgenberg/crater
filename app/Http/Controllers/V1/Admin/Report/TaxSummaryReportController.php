@@ -10,7 +10,6 @@ use Crater\Models\Tax;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\App;
 use PDF;
-use Silber\Bouncer\BouncerFacade;
 
 class TaxSummaryReportController extends Controller
 {
@@ -25,9 +24,7 @@ class TaxSummaryReportController extends Controller
     {
         $company = Company::where('unique_hash', $hash)->first();
 
-        BouncerFacade::scope()->to($company->id);
-
-        $this->authorize('view report', $company);
+        $this->authorizeForCompany('view report', $company, $company->id);
 
         $locale = CompanySetting::getSetting('language',  $company->id);
 

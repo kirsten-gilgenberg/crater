@@ -11,7 +11,6 @@ use Crater\Models\Payment;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\App;
 use PDF;
-use Silber\Bouncer\BouncerFacade;
 
 class ProfitLossReportController extends Controller
 {
@@ -26,9 +25,7 @@ class ProfitLossReportController extends Controller
     {
         $company = Company::where('unique_hash', $hash)->first();
 
-        BouncerFacade::scope()->to($company->id);
-
-        $this->authorize('view report', $company);
+        $this->authorizeForCompany('view report', $company, $company->id);
 
         $locale = CompanySetting::getSetting('language',  $company->id);
 
