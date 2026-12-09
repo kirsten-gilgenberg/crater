@@ -25,6 +25,8 @@ class ProfitLossReportController extends Controller
     {
         $company = Company::where('unique_hash', $hash)->first();
 
+        abort_if(! $company, 404);
+
         $this->authorizeForCompany('view report', $company, $company->id);
 
         $locale = CompanySetting::getSetting('language',  $company->id);
