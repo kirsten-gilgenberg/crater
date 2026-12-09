@@ -9,7 +9,7 @@ beforeEach(function () {
 });
 
 test('getGeneratedPDFOrStream returns raw pdf bytes from dompdf', function () {
-    $invoice = Invoice::first();
+    $invoice = Invoice::factory()->hasItems(2)->create();
 
     $response = $invoice->getGeneratedPDFOrStream('invoice');
 
