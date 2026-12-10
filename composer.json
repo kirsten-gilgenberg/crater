@@ -88,6 +88,10 @@
     },
     "audit": {
       "ignore": {
+        "PKSA-f7y1-63y2-26n7": "Fixed only in nesbot/carbon 3.x, which needs a newer Laravel; follow-up of BAH-5250.",
+        "PKSA-4m8w-st5d-6d84": "Fixed only in nesbot/carbon 3.x, which needs a newer Laravel; follow-up of BAH-5250.",
+        "PKSA-b567-hr8h-6y87": "Pre-existing on bahmni-master (predis 1.1.10). Fix needs predis 3.x, a major upgrade; not reached by the shipped config (Redis is optional, single-node connections only). Separate follow-up.",
+        "PKSA-f9j7-4qg7-xnh7": "Pre-existing on bahmni-master (predis 1.1.10). Fix needs predis 3.x, a major upgrade; not reached by the shipped config (Redis is optional, single-node connections only). Separate follow-up.",
         "PKSA-yxbx-3c9s-cjt9": "No fix on Laravel 9.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
         "PKSA-b41t-wbzk-9q51": "No fix on Laravel 9.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
         "PKSA-d5tc-s1qs-h781": "No fix on Laravel 9.x (fixed in 10.48.29+); needs Laravel 10 follow-up of BAH-5250.",
